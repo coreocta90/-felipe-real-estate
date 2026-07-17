@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Real Estate Hero",
+  "description": "A full-screen luxury real estate hero section with background video, responsive navigation, stats, and elegant animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
